@@ -181,7 +181,7 @@ Follow these steps to run Agent Network locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/nitishkpathak/agent-network
+git clone (https://github.com/nitishkpathak/agent-network)
 ```
 
 ```bash
