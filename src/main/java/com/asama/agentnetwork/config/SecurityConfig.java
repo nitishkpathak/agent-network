@@ -88,7 +88,7 @@ public class SecurityConfig {
                                 HttpMethod.POST,
                                 "/api/v1/agents/login"
                         ).permitAll()
-
+                        .requestMatchers(HttpMethod.GET, "/health").permitAll()
                         .requestMatchers("/error").permitAll()
 
                         .anyRequest().authenticated()
